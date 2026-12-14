@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <elements>
+        <e k="farmopoly_storeName" v="Farmopoly-Spieltisch"/>
+        <e k="farmopoly_storeFunction" v="Farmopoly mit 2–6 Spielern (nur Spielgeld)"/>
+        <e k="farmopoly_action_openTable" v="Farmopoly spielen"/>
+        <e k="farmopoly_text_unmortgage" v="Hypothek ablösen"/>
+        <e k="farmopoly_text_leaveSeat" v="Platz verlassen"/>
+        <e k="farmopoly_notice_confirm" v="Zum Bestätigen nochmal drücken."/>
+        <e k="farmopoly_thousandsSep" v="."/>
+        <e k="farmopoly_moneyFormat" v="%s €"/>
+        <e k="farmopoly_playerName" v="Spieler"/>
+        <e k="farmopoly_botName" v="Helfer %s"/>
+        <e k="input_FARMOPOLY_ROLL" v="Würfeln"/>
+        <e k="input_FARMOPOLY_BUY" v="Kaufen"/>
+        <e k="input_FARMOPOLY_DECLINE" v="Nicht kaufen"/>
+        <e k="input_FARMOPOLY_END_TURN" v="Zug beenden"/>
+        <e k="input_FARMOPOLY_PAY_JAIL" v="Aus der Testphase freikaufen"/>
+        <e k="input_FARMOPOLY_SELECT_PREV" v="Grundstück zurück"/>
+        <e k="input_FARMOPOLY_SELECT_NEXT" v="Grundstück vor"/>
+        <e k="input_FARMOPOLY_BUILD" v="Scheune / Gutshof bauen"/>
+        <e k="input_FARMOPOLY_SELL" v="Gebäude verkaufen"/>
+        <e k="input_FARMOPOLY_MORTGAGE" v="Hypothek aufnehmen"/>
+        <e k="input_FARMOPOLY_JOIN" v="Mitspielen"/>
+        <e k="input_FARMOPOLY_ADD_BOT" v="Helfer (Bot) dazuholen"/>
+        <e k="input_FARMOPOLY_START" v="Spiel starten"/>
+        <e k="input_FARMOPOLY_GIVE_UP" v="Aufgeben"/>
+        <e k="input_FARMOPOLY_RESET" v="Tisch abräumen"/>
+        <e k="input_FARMOPOLY_LEAVE" v="Tisch verlassen"/>
+        <e k="farmopoly_field_00" v="Farm gestartet"/>
+        <e k="farmopoly_field_01" v="LS08"/>
+        <e k="farmopoly_field_02" v="Gemeinschaft"/>
+        <e k="farmopoly_field_03" v="LS09"/>
+        <e k="farmopoly_field_04" v="Pachtzahlung"/>
+        <e k="farmopoly_field_05" v="ModHub Upload Center"/>
+        <e k="farmopoly_field_06" v="LS11"/>
+        <e k="farmopoly_field_07" v="Ereignis"/>
+        <e k="farmopoly_field_08" v="LS13"/>
+        <e k="farmopoly_field_09" v="LS15"/>
+        <e k="farmopoly_field_10" v="ModHub-Testphase"/>
+        <e k="farmopoly_field_11" v="Mr.-Marcel-5-Allee"/>
+        <e k="farmopoly_field_12" v="Biogasanlage"/>
+        <e k="farmopoly_field_13" v="Benni-Straße"/>
+        <e k="farmopoly_field_14" v="Chaki-Weg"/>
+        <e k="farmopoly_field_15" v="Dedicated Server Bahnhof"/>
+        <e k="farmopoly_field_16" v="LS17"/>
+        <e k="farmopoly_field_17" v="Gemeinschaft"/>
+        <e k="farmopoly_field_18" v="LS19"/>
+        <e k="farmopoly_field_19" v="LS22"/>
+        <e k="farmopoly_field_20" v="BGA-Pause"/>
+        <e k="farmopoly_field_21" v="Amboss-Platz"/>
+        <e k="farmopoly_field_22" v="Ereignis"/>
+        <e k="farmopoly_field_23" v="Stefan-Maurus-Ring"/>
+        <e k="farmopoly_field_24" v="Christian-Ammann-Boulevard"/>
+        <e k="farmopoly_field_25" v="GDN Hauptbahnhof"/>
+        <e k="farmopoly_field_26" v="Elmcreek"/>
+        <e k="farmopoly_field_27" v="Haut-Beyleron"/>
+        <e k="farmopoly_field_28" v="Fendt Werk"/>
+        <e k="farmopoly_field_29" v="Erlengrat"/>
+        <e k="farmopoly_field_30" v="Mod eingereicht"/>
+        <e k="farmopoly_field_31" v="ModHub-Zentrum"/>
+        <e k="farmopoly_field_32" v="Barnyard Meetup"/>
+        <e k="farmopoly_field_33" v="Gemeinschaft"/>
+        <e k="farmopoly_field_34" v="FarmCon Arena"/>
+        <e k="farmopoly_field_35" v="TestRunner Terminal"/>
+        <e k="farmopoly_field_36" v="Ereignis"/>
+        <e k="farmopoly_field_37" v="GIANTS Engine"/>
+        <e k="farmopoly_field_38" v="Reparaturkosten"/>
+        <e k="farmopoly_field_39" v="GIANTS Software HQ"/>
+        <e k="farmopoly_token_Moai" v="Moai"/>
+        <e k="farmopoly_token_Pferd" v="Pferd"/>
+        <e k="farmopoly_token_Traktor" v="Traktor"/>
+        <e k="farmopoly_token_Kuh" v="Kuh"/>
+        <e k="farmopoly_token_Maehdrescher" v="Mähdrescher"/>
+        <e k="farmopoly_token_Schwein" v="Schwein"/>
+        <e k="farmopoly_group_brown" v="Braun"/>
+        <e k="farmopoly_group_lightblue" v="Hellblau"/>
+        <e k="farmopoly_group_pink" v="Rosa"/>
+        <e k="farmopoly_group_orange" v="Orange"/>
+        <e k="farmopoly_group_red" v="Rot"/>
+        <e k="farmopoly_group_yellow" v="Gelb"/>
+        <e k="farmopoly_group_green" v="Grün"/>
+        <e k="farmopoly_group_darkblue" v="Dunkelblau"/>
+        <e k="farmopoly_deck_ereignis" v="Ereignis"/>
+        <e k="farmopoly_deck_gemeinschaft" v="Gemeinschaft"/>
+        <e k="farmopoly_deck_legendary" v="Legendäre Karte"/>
+        <e k="farmopoly_card_E01" v="Deine Log.txt ist sauber. Ziehe 100.000 € ein."/>
+        <e k="farmopoly_card_E02" v="Der Helfer hat das Feld perfekt abgearbeitet. Rücke 3 Felder vor."/>
+        <e k="farmopoly_card_E03" v="FarmCon-Wochenende! Erhalte von jedem Mitspieler 25.000 €."/>
+        <e k="farmopoly_card_E04" v="Der ModHub hat deinen Mod freigegeben. Ziehe 150.000 € ein."/>
+        <e k="farmopoly_card_E05" v="Du hast vergessen, die Log.txt anzuhängen. Zahle 50.000 €."/>
+        <e k="farmopoly_card_E06" v="Server-Neustart erforderlich. Setze eine Runde aus."/>
+        <e k="farmopoly_card_E07" v="Ein neuer DLC wurde angekündigt. Rücke bis zum nächsten Bahnhof vor."/>
+        <e k="farmopoly_card_E08" v="Der Helfer fährt in den Fluss. Zahle 75.000 € Reparaturkosten."/>
+        <e k="farmopoly_card_E09" v="Mr. Marcel 5 präsentiert deinen Hof. Ziehe 200.000 € ein."/>
+        <e k="farmopoly_card_E10" v="Zu viele Fehler in der XML-Datei. Gehe direkt in die ModHub-Testphase."/>
+        <e k="farmopoly_card_E11" v="Claas, Fendt und John Deere veranstalten Feldtage. Erhalte 100.000 € Sponsoring."/>
+        <e k="farmopoly_card_E12" v="Patch Day erfolgreich. Erhalte 150.000 €."/>
+        <e k="farmopoly_card_E13" v="Du hast einen Spielstand ohne Backup gelöscht. Verliere 100.000 €."/>
+        <e k="farmopoly_card_E14" v="Die Community feiert deinen Mod. Erhalte 50.000 € von jedem Mitspieler."/>
+        <e k="farmopoly_card_E15" v="Der Traktor steckt zwischen zwei Bäumen fest. Zahle 50.000 €."/>
+        <e k="farmopoly_card_E16" v="Du hast alle Collectibles gefunden. Erhalte 125.000 €."/>
+        <e k="farmopoly_card_L1" v="GIANTS Engine Upgrade: Sofort 500.000 € erhalten."/>
+        <e k="farmopoly_card_L2" v="Legendärer Modder: Erhalte von jedem Spieler 100.000 €."/>
+        <e k="farmopoly_card_L3" v="Kann ich ohne Log.txt Hilfe bekommen? Gehe direkt in die ModHub-Testphase. Ziehe nicht über LOS."/>
+        <e k="farmopoly_card_G01" v="Amboss liked deinen Beitrag. Gehe auf LOS."/>
+        <e k="farmopoly_card_G02" v="Benni hilft dir bei der Fehlersuche. Erhalte 100.000 €."/>
+        <e k="farmopoly_card_G03" v="Du hast die Suchfunktion des Forums benutzt. Erhalte 50.000 €."/>
+        <e k="farmopoly_card_G04" v="Doppelte Frage zum hundertsten Mal gestellt. Zahle 25.000 €."/>
+        <e k="farmopoly_card_G05" v="Dein Mod hat Goldstatus erreicht. Erhalte 200.000 €."/>
+        <e k="farmopoly_card_G06" v="Der Multiplayer-Server läuft seit 30 Tagen stabil. Ziehe 75.000 € ein."/>
+        <e k="farmopoly_card_G07" v="Konflikt zwischen zwei Mods. Zahle 75.000 €."/>
+        <e k="farmopoly_card_G08" v="Du hilfst einem Neuling im Forum. Erhalte 50.000 €."/>
+        <e k="farmopoly_card_G09" v="Der Mähdrescher ist leer, aber der Helfer fährt weiter. Zahle 25.000 €."/>
+        <e k="farmopoly_card_G10" v="Vertrag mit der Biogasanlage abgeschlossen. Erhalte 150.000 €."/>
+        <e k="farmopoly_card_G11" v="FarmCon-Gewinnspiel. Erhalte 100.000 €."/>
+        <e k="farmopoly_card_G12" v="Der ModHub lehnt deinen Upload ab. Gehe 3 Felder zurück."/>
+        <e k="farmopoly_card_G13" v="Du findest einen versteckten Bug. Erhalte 75.000 € Belohnung."/>
+        <e k="farmopoly_card_G14" v="Neue Map veröffentlicht. Alle Mitspieler zahlen dir 25.000 €."/>
+        <e k="farmopoly_card_G15" v="Der Dedicated Server ist abgestürzt. Setze eine Runde aus."/>
+        <e k="farmopoly_card_G16" v="Du hast die komplette Patchnote gelesen. Erhalte 50.000 €."/>
+        <e k="farmopoly_reason_passGo" v="über LOS"/>
+        <e k="farmopoly_reason_card" v="Karte"/>
+        <e k="farmopoly_reason_jailFine" v="Freikauf"/>
+        <e k="farmopoly_reason_jailForced" v="Freikauf nach 3 Versuchen"/>
+        <e k="farmopoly_log_join" v="%s setzt sich als %s an den Tisch."/>
+        <e k="farmopoly_log_joinBot" v="%s (Bot) setzt sich als %s an den Tisch."/>
+        <e k="farmopoly_log_leave" v="%s verlässt den Tisch."/>
+        <e k="farmopoly_log_reset" v="Der Tisch wurde abgeräumt."/>
+        <e k="farmopoly_log_start" v="Farmopoly startet mit %s Spielern. %s beginnt."/>
+        <e k="farmopoly_log_turn" v="%s ist am Zug."/>
+        <e k="farmopoly_log_skip" v="%s setzt diese Runde aus."/>
+        <e k="farmopoly_log_roll" v="%s würfelt %s + %s."/>
+        <e k="farmopoly_log_doubles" v="Pasch! %s darf nochmal würfeln."/>
+        <e k="farmopoly_log_threeDoubles" v="Dreimal Pasch – das riecht nach Fehlern in der Log.txt!"/>
+        <e k="farmopoly_log_toJail" v="%s muss in die %s."/>
+        <e k="farmopoly_log_jailDoubles" v="%s kommt mit Pasch aus der ModHub-Testphase."/>
+        <e k="farmopoly_log_jailStay" v="%s bleibt in der ModHub-Testphase (Versuch %s/3)."/>
+        <e k="farmopoly_log_lands" v="%s landet auf %s."/>
+        <e k="farmopoly_log_cantAfford" v="%s kann sich %s nicht leisten."/>
+        <e k="farmopoly_log_mortgagedNoRent" v="%s hat eine Hypothek – keine Pacht."/>
+        <e k="farmopoly_log_pay" v="%s zahlt %s (%s)."/>
+        <e k="farmopoly_log_receive" v="%s erhält %s (%s)."/>
+        <e k="farmopoly_log_transfer" v="%s zahlt %s an %s (%s)."/>
+        <e k="farmopoly_log_drawCard" v="%s zieht %s: %s"/>
+        <e k="farmopoly_log_buy" v="%s kauft %s für %s."/>
+        <e k="farmopoly_log_decline" v="%s verzichtet auf %s."/>
+        <e k="farmopoly_log_buildBarn" v="%s baut eine Scheune auf %s."/>
+        <e k="farmopoly_log_buildEstate" v="%s baut einen Gutshof auf %s."/>
+        <e k="farmopoly_log_sellBarn" v="%s verkauft eine Scheune auf %s (+%s)."/>
+        <e k="farmopoly_log_sellEstate" v="%s verkauft den Gutshof auf %s (+%s)."/>
+        <e k="farmopoly_log_mortgage" v="%s nimmt eine Hypothek auf %s auf (+%s)."/>
+        <e k="farmopoly_log_unmortgage" v="%s löst die Hypothek auf %s ab (%s)."/>
+        <e k="farmopoly_log_bankruptPlayer" v="%s ist pleite. Alles geht an %s."/>
+        <e k="farmopoly_log_bankruptBank" v="%s ist pleite. Alles geht an die Bank."/>
+        <e k="farmopoly_log_winner" v="%s gewinnt Farmopoly!"/>
+        <e k="farmopoly_log_botsWin" v="Kein Mensch mehr am Tisch – %s übernimmt den Hof und gewinnt!"/>
+        <e k="farmopoly_err_running" v="Das Spiel läuft schon."/>
+        <e k="farmopoly_err_full" v="Der Tisch ist voll."/>
+        <e k="farmopoly_err_tooFar" v="Du stehst zu weit vom Spieltisch weg."/>
+        <e k="farmopoly_err_seated" v="Du sitzt schon am Tisch."/>
+        <e k="farmopoly_err_minPlayers" v="Mindestens 2 Spieler nötig."/>
+        <e k="farmopoly_err_onlyPlayersStart" v="Nur Mitspieler können starten."/>
+        <e k="farmopoly_err_onlyPlayersBots" v="Nur Mitspieler können Helfer dazuholen."/>
+        <e k="farmopoly_err_adminOnly" v="Nur der Admin kann ein laufendes Spiel abbrechen."/>
+        <e k="farmopoly_err_tableEmpty" v="Der Tisch ist schon leer."/>
+        <e k="farmopoly_err_noSeat" v="Du sitzt nicht am Tisch."/>
+        <e k="farmopoly_err_notYourSeat" v="Das ist nicht dein Platz."/>
+        <e k="farmopoly_err_gameOver" v="Das Spiel ist vorbei."/>
+        <e k="farmopoly_err_alreadyOut" v="Du bist schon ausgeschieden."/>
+        <e k="farmopoly_err_notRunning" v="Das Spiel läuft nicht."/>
+        <e k="farmopoly_err_eliminated" v="Du bist ausgeschieden."/>
+        <e k="farmopoly_err_notYourTurn" v="Du bist nicht am Zug."/>
+        <e k="farmopoly_err_noRollNow" v="Jetzt wird nicht gewürfelt."/>
+        <e k="farmopoly_err_debtFirst" v="Erst Schulden begleichen."/>
+        <e k="farmopoly_err_nothingToBuy" v="Hier gibt es nichts zu kaufen."/>
+        <e k="farmopoly_err_noMoney" v="Nicht genug Geld."/>
+        <e k="farmopoly_err_nothingToDecide" v="Hier gibt es nichts zu entscheiden."/>
+        <e k="farmopoly_err_turnNotDone" v="Dein Zug ist noch nicht fertig."/>
+        <e k="farmopoly_err_debtor" v="%s muss erst Schulden begleichen."/>
+        <e k="farmopoly_err_notNow" v="Jetzt nicht."/>
+        <e k="farmopoly_err_notInJail" v="Du bist nicht in der ModHub-Testphase."/>
+        <e k="farmopoly_err_noProperty" v="Kein Grundstück ausgewählt."/>
+        <e k="farmopoly_err_notOwner" v="Das gehört dir nicht."/>
+        <e k="farmopoly_err_buildOnlyTurn" v="Bauen nur, wenn du am Zug bist."/>
+        <e k="farmopoly_err_cantBuildHere" v="Hier kann man nicht bauen."/>
+        <e k="farmopoly_err_noFullGroup" v="Dir gehört nicht die ganze Farbgruppe."/>
+        <e k="farmopoly_err_mortgagedGroup" v="Erst alle Hypotheken der Gruppe ablösen."/>
+        <e k="farmopoly_err_maxBuildings" v="Hier steht schon ein Gutshof."/>
+        <e k="farmopoly_err_buildEvenly" v="Gleichmäßig bauen: erst die anderen Felder der Gruppe."/>
+        <e k="farmopoly_err_sellOnlyTurn" v="Verkaufen nur, wenn du am Zug bist."/>
+        <e k="farmopoly_err_nothingBuilt" v="Hier steht nichts."/>
+        <e k="farmopoly_err_sellEvenly" v="Gleichmäßig abreißen: erst die anderen Felder der Gruppe."/>
+        <e k="farmopoly_err_unmortgageOnlyTurn" v="Ablösen nur, wenn du am Zug bist."/>
+        <e k="farmopoly_err_noMoneyUnmortgage" v="Nicht genug Geld zum Ablösen."/>
+        <e k="farmopoly_err_mortgageOnlyTurn" v="Hypothek nur, wenn du am Zug bist."/>
+        <e k="farmopoly_err_sellBuildingsFirst" v="Erst alle Gebäude der Gruppe verkaufen."/>
+        <e k="farmopoly_err_unknown" v="Unbekannte Aktion."/>
+        <e k="farmopoly_hud_lobby" v="Lobby – warte auf Spieler (2–6)"/>
+        <e k="farmopoly_hud_turn" v="Zug %s"/>
+        <e k="farmopoly_hud_finished" v="Spiel beendet"/>
+        <e k="farmopoly_hud_noPlayers" v="Noch niemand am Tisch."/>
+        <e k="farmopoly_hud_atTurn" v="Am Zug: %s – %s"/>
+        <e k="farmopoly_hud_phaseRoll" v="würfeln"/>
+        <e k="farmopoly_hud_phaseBuy" v="Kaufentscheidung"/>
+        <e k="farmopoly_hud_phaseDone" v="Zug beenden"/>
+        <e k="farmopoly_hud_phaseBot" v="denkt nach …"/>
+        <e k="farmopoly_hud_dice" v="Wurf: %s + %s = %s"/>
+        <e k="farmopoly_hud_doubles" v=" (Pasch)"/>
+        <e k="farmopoly_hud_buyQuestion" v="Kaufen? %s für %s"/>
+        <e k="farmopoly_hud_wins" v="%s gewinnt!"/>
+        <e k="farmopoly_hud_selection" v="Auswahl: %s"/>
+        <e k="farmopoly_hud_estate" v="Gutshof"/>
+        <e k="farmopoly_hud_barn" v="%s Scheune"/>
+        <e k="farmopoly_hud_barns" v="%s Scheunen"/>
+        <e k="farmopoly_hud_mortgaged" v="Hypothek"/>
+        <e k="farmopoly_hud_rent" v="Pacht %s"/>
+        <e k="farmopoly_hud_build" v="Bauen %s"/>
+        <e k="farmopoly_hud_unmortgage" v="Ablösen %s"/>
+        <e k="farmopoly_hud_mortgageValue" v="Hypothek %s"/>
+        <e k="farmopoly_hud_flagSkip" v="setzt aus"/>
+        <e k="farmopoly_hud_flagBankrupt" v="pleite"/>
+        <e k="farmopoly_hud_flagBot" v="Bot"/>
+        <e k="farmopoly_hud_flagYou" v="du"/>
+        <e k="farmopoly_hud_inJail" v="sitzt in der %s"/>
+        <e k="farmopoly_hud_visiting" v="%s (nur zu Besuch)"/>
+        <e k="farmopoly_popup_yourTurn" v="Du bist dran!"/>
+        <e k="farmopoly_popup_playerTurn" v="%s ist dran!"/>
+        <e k="farmopoly_popup_doubles" v="Pasch!"/>
+        <e k="farmopoly_popup_doublesText" v="Du darfst nochmal würfeln."/>
+        <e k="farmopoly_popup_jail" v="Ab ins Review!"/>
+        <e k="farmopoly_popup_jailText" v="Du sitzt in der ModHub-Testphase."/>
+        <e k="farmopoly_popup_bankrupt" v="Pleite!"/>
+        <e k="farmopoly_popup_bankruptText" v="Für dich ist das Spiel vorbei."/>
+        <e k="farmopoly_popup_gameOver" v="Spielende"/>
+        <e k="farmopoly_popup_youWin" v="Du hast gewonnen!"/>
+        <e k="farmopoly_popup_winner" v="%s gewinnt!"/>
+        <e k="farmopoly_popup_bought" v="Gekauft!"/>
+        <e k="farmopoly_popup_boughtText" v="%s gehört jetzt dir."/>
+    </elements>
+</l10n>

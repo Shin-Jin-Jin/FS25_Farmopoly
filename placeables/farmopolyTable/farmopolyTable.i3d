@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="farmopolyTable" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="19" filename="../../textures/cards/cards_ereignis.dds"/>
+    <File fileId="21" filename="../../textures/cards/cards_gemeinschaft.dds"/>
+    <File fileId="17" filename="../../textures/farmopoly_board.dds"/>
+    <File fileId="4" filename="../../textures/figures/Gutshof_diffuse.dds"/>
+    <File fileId="5" filename="../../textures/figures/Kuh_diffuse.dds"/>
+    <File fileId="7" filename="../../textures/figures/Maehdrescher_diffuse.dds"/>
+    <File fileId="8" filename="../../textures/figures/Moai_diffuse.dds"/>
+    <File fileId="9" filename="../../textures/figures/Pferd_diffuse.dds"/>
+    <File fileId="1" filename="../../textures/figures/Scheune_diffuse.dds"/>
+    <File fileId="10" filename="../../textures/figures/Schwein_diffuse.dds"/>
+    <File fileId="11" filename="../../textures/figures/Traktor_diffuse.dds"/>
+    <File fileId="12" filename="../../textures/table_diffuse.dds"/>
+    <File fileId="13" filename="../../textures/table_normal.dds"/>
+    <File fileId="22" filename="../../textures/table_specular.dds"/>
+    <File fileId="23" filename="../../textures/farmopoly_board_en.dds"/>
+    <File fileId="24" filename="../../textures/cards/cards_ereignis_en.dds"/>
+    <File fileId="25" filename="../../textures/cards/cards_gemeinschaft_en.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="barn_mat" materialId="1" specularColor="0.301961 1 0">
+      <Texture fileId="1"/>
+    </Material>
+    <Material name="boardFrame_mat" materialId="10" diffuseColor="0.121569 0.219608 0.109804 1" specularColor="0.301961 1 0">
+    </Material>
+    <Material name="boardGold_mat" materialId="11" diffuseColor="0.8 0.619608 0.219608 1" specularColor="0.65098 1 0">
+    </Material>
+    <Material name="cardsEreignis_mat" materialId="13" specularColor="0.45098 1 0">
+      <Texture fileId="19"/>
+    </Material>
+    <Material name="cardsGemeinschaft_mat" materialId="14" specularColor="0.45098 1 0">
+      <Texture fileId="21"/>
+    </Material>
+    <Material name="estate_mat" materialId="2" specularColor="0.301961 1 0">
+      <Texture fileId="4"/>
+    </Material>
+    <Material name="farmopolyBoard_mat" materialId="12" specularColor="0.4 1 0">
+      <Texture fileId="17"/>
+    </Material>
+    <Material name="tableWood_mat" materialId="9" specularColor="0.301961 1 0">
+      <Texture fileId="12"/>
+      <Normalmap fileId="13"/>
+      <Glossmap fileId="22"/>
+    </Material>
+    <Material name="tokenKuh_mat" materialId="3" specularColor="0.54902 1 0">
+      <Texture fileId="5"/>
+    </Material>
+    <Material name="tokenMaehdrescher_mat" materialId="4" specularColor="0.54902 1 0">
+      <Texture fileId="7"/>
+    </Material>
+    <Material name="tokenMoai_mat" materialId="5" specularColor="0.54902 1 0">
+      <Texture fileId="8"/>
+    </Material>
+    <Material name="tokenPferd_mat" materialId="6" specularColor="0.54902 1 0">
+      <Texture fileId="9"/>
+    </Material>
+    <Material name="tokenSchwein_mat" materialId="7" specularColor="0.54902 1 0">
+      <Texture fileId="10"/>
+    </Material>
+    <Material name="tokenTraktor_mat" materialId="8" specularColor="0.54902 1 0">
+      <Texture fileId="11"/>
+    </Material>
+    <Material name="farmopolyBoard_mat_en" materialId="15" specularColor="0.4 1 0">
+      <Texture fileId="23"/>
+    </Material>
+    <Material name="cardsEreignis_mat_en" materialId="16" specularColor="0.45098 1 0">
+      <Texture fileId="24"/>
+    </Material>
+    <Material name="cardsGemeinschaft_mat_en" materialId="17" specularColor="0.45098 1 0">
+      <Texture fileId="25"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="farmopolyTable.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="farmopolyTable" clipDistance="300" nodeId="32">
+      <TransformGroup name="board" translation="0 0.7925 0" nodeId="33">
+        <TransformGroup name="buildings" nodeId="34">
+          <TransformGroup name="field00" nodeId="35"/>
+          <TransformGroup name="field01" nodeId="36">
+            <Shape visibility="false" name="barn1" translation="0.203564 0 0.263403" shapeId="1" nodeId="37" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2" translation="0.217603 0 0.263403" shapeId="1" nodeId="38" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3" translation="0.231642 0 0.263403" shapeId="1" nodeId="39" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4" translation="0.245681 0 0.263403" shapeId="1" nodeId="40" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate" translation="0.224622 0 0.263403" shapeId="2" nodeId="41" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field02" nodeId="42"/>
+          <TransformGroup name="field03" nodeId="43">
+            <Shape visibility="false" name="barn1.001" translation="0.0912528 0 0.263403" shapeId="1" nodeId="44" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.001" translation="0.105292 0 0.263403" shapeId="1" nodeId="45" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.001" translation="0.119331 0 0.263403" shapeId="1" nodeId="46" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.001" translation="0.133369 0 0.263403" shapeId="1" nodeId="47" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.001" translation="0.112311 0 0.263403" shapeId="2" nodeId="48" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field04" nodeId="49"/>
+          <TransformGroup name="field05" nodeId="50"/>
+          <TransformGroup name="field06" nodeId="51">
+            <Shape visibility="false" name="barn1.002" translation="-0.0772139 0 0.263403" shapeId="1" nodeId="52" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.002" translation="-0.063175 0 0.263403" shapeId="1" nodeId="53" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.002" translation="-0.0491361 0 0.263403" shapeId="1" nodeId="54" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.002" translation="-0.0350972 0 0.263403" shapeId="1" nodeId="55" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.002" translation="-0.0561556 0 0.263403" shapeId="2" nodeId="56" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field07" nodeId="57"/>
+          <TransformGroup name="field08" nodeId="58">
+            <Shape visibility="false" name="barn1.003" translation="-0.189525 0 0.263403" shapeId="1" nodeId="59" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.003" translation="-0.175486 0 0.263403" shapeId="1" nodeId="60" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.003" translation="-0.161447 0 0.263403" shapeId="1" nodeId="61" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.003" translation="-0.147408 0 0.263403" shapeId="1" nodeId="62" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.003" translation="-0.168467 0 0.263403" shapeId="2" nodeId="63" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field09" nodeId="64">
+            <Shape visibility="false" name="barn1.004" translation="-0.245681 0 0.263403" shapeId="1" nodeId="65" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.004" translation="-0.231642 0 0.263403" shapeId="1" nodeId="66" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.004" translation="-0.217603 0 0.263403" shapeId="1" nodeId="67" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.004" translation="-0.203564 0 0.263403" shapeId="1" nodeId="68" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.004" translation="-0.224622 0 0.263403" shapeId="2" nodeId="69" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field10" nodeId="70"/>
+          <TransformGroup name="field11" nodeId="71">
+            <Shape visibility="false" name="barn1.005" translation="-0.263403 0 0.203564" rotation="-0 -90 0" shapeId="1" nodeId="72" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.005" translation="-0.263403 0 0.217603" rotation="-0 -90 0" shapeId="1" nodeId="73" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.005" translation="-0.263403 0 0.231642" rotation="-0 -90 0" shapeId="1" nodeId="74" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.005" translation="-0.263403 0 0.245681" rotation="-0 -90 0" shapeId="1" nodeId="75" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.005" translation="-0.263403 0 0.224622" rotation="-0 -90 0" shapeId="2" nodeId="76" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field12" nodeId="77"/>
+          <TransformGroup name="field13" nodeId="78">
+            <Shape visibility="false" name="barn1.006" translation="-0.263403 0 0.0912528" rotation="-0 -90 0" shapeId="1" nodeId="79" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.006" translation="-0.263403 0 0.105292" rotation="-0 -90 0" shapeId="1" nodeId="80" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.006" translation="-0.263403 0 0.119331" rotation="-0 -90 0" shapeId="1" nodeId="81" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.006" translation="-0.263403 0 0.133369" rotation="-0 -90 0" shapeId="1" nodeId="82" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.006" translation="-0.263403 0 0.112311" rotation="-0 -90 0" shapeId="2" nodeId="83" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field14" nodeId="84">
+            <Shape visibility="false" name="barn1.007" translation="-0.263403 0 0.0350972" rotation="-0 -90 0" shapeId="1" nodeId="85" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.007" translation="-0.263403 0 0.0491361" rotation="-0 -90 0" shapeId="1" nodeId="86" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.007" translation="-0.263403 0 0.063175" rotation="-0 -90 0" shapeId="1" nodeId="87" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.007" translation="-0.263403 0 0.0772139" rotation="-0 -90 0" shapeId="1" nodeId="88" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.007" translation="-0.263403 0 0.0561556" rotation="-0 -90 0" shapeId="2" nodeId="89" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field15" nodeId="90"/>
+          <TransformGroup name="field16" nodeId="91">
+            <Shape visibility="false" name="barn1.008" translation="-0.263403 0 -0.0772139" rotation="-0 -90 0" shapeId="1" nodeId="92" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.008" translation="-0.263403 0 -0.063175" rotation="-0 -90 0" shapeId="1" nodeId="93" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.008" translation="-0.263403 0 -0.0491361" rotation="-0 -90 0" shapeId="1" nodeId="94" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.008" translation="-0.263403 0 -0.0350972" rotation="-0 -90 0" shapeId="1" nodeId="95" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.008" translation="-0.263403 0 -0.0561556" rotation="-0 -90 0" shapeId="2" nodeId="96" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field17" nodeId="97"/>
+          <TransformGroup name="field18" nodeId="98">
+            <Shape visibility="false" name="barn1.009" translation="-0.263403 0 -0.189525" rotation="-0 -90 0" shapeId="1" nodeId="99" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.009" translation="-0.263403 0 -0.175486" rotation="-0 -90 0" shapeId="1" nodeId="100" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.009" translation="-0.263403 0 -0.161447" rotation="-0 -90 0" shapeId="1" nodeId="101" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.009" translation="-0.263403 0 -0.147408" rotation="-0 -90 0" shapeId="1" nodeId="102" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.009" translation="-0.263403 0 -0.168467" rotation="-0 -90 0" shapeId="2" nodeId="103" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field19" nodeId="104">
+            <Shape visibility="false" name="barn1.010" translation="-0.263403 0 -0.245681" rotation="-0 -90 0" shapeId="1" nodeId="105" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.010" translation="-0.263403 0 -0.231642" rotation="-0 -90 0" shapeId="1" nodeId="106" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.010" translation="-0.263403 0 -0.217603" rotation="-0 -90 0" shapeId="1" nodeId="107" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.010" translation="-0.263403 0 -0.203564" rotation="-0 -90 0" shapeId="1" nodeId="108" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.010" translation="-0.263403 0 -0.224622" rotation="-0 -90 0" shapeId="2" nodeId="109" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field20" nodeId="110"/>
+          <TransformGroup name="field21" nodeId="111">
+            <Shape visibility="false" name="barn1.011" translation="-0.245681 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="112" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.011" translation="-0.231642 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="113" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.011" translation="-0.217603 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="114" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.011" translation="-0.203564 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="115" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.011" translation="-0.224622 0 -0.263403" rotation="-0 -180 -0" shapeId="2" nodeId="116" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field22" nodeId="117"/>
+          <TransformGroup name="field23" nodeId="118">
+            <Shape visibility="false" name="barn1.012" translation="-0.133369 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="119" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.012" translation="-0.119331 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="120" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.012" translation="-0.105292 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="121" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.012" translation="-0.0912528 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="122" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.012" translation="-0.112311 0 -0.263403" rotation="-0 -180 -0" shapeId="2" nodeId="123" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field24" nodeId="124">
+            <Shape visibility="false" name="barn1.013" translation="-0.0772139 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="125" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.013" translation="-0.063175 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="126" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.013" translation="-0.0491361 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="127" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.013" translation="-0.0350972 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="128" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.013" translation="-0.0561556 0 -0.263403" rotation="-0 -180 -0" shapeId="2" nodeId="129" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field25" nodeId="130"/>
+          <TransformGroup name="field26" nodeId="131">
+            <Shape visibility="false" name="barn1.014" translation="0.0350972 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="132" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.014" translation="0.0491361 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="133" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.014" translation="0.063175 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="134" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.014" translation="0.0772139 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="135" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.014" translation="0.0561556 0 -0.263403" rotation="-0 -180 -0" shapeId="2" nodeId="136" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field27" nodeId="137">
+            <Shape visibility="false" name="barn1.015" translation="0.0912528 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="138" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.015" translation="0.105292 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="139" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.015" translation="0.119331 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="140" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.015" translation="0.133369 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="141" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.015" translation="0.112311 0 -0.263403" rotation="-0 -180 -0" shapeId="2" nodeId="142" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field28" nodeId="143"/>
+          <TransformGroup name="field29" nodeId="144">
+            <Shape visibility="false" name="barn1.016" translation="0.203564 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="145" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.016" translation="0.217603 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="146" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.016" translation="0.231642 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="147" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.016" translation="0.245681 0 -0.263403" rotation="-0 -180 -0" shapeId="1" nodeId="148" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.016" translation="0.224622 0 -0.263403" rotation="-0 -180 -0" shapeId="2" nodeId="149" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field30" nodeId="150"/>
+          <TransformGroup name="field31" nodeId="151">
+            <Shape visibility="false" name="barn1.017" translation="0.263403 0 -0.245681" rotation="-0 90 0" shapeId="1" nodeId="152" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.017" translation="0.263403 0 -0.231642" rotation="-0 90 0" shapeId="1" nodeId="153" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.017" translation="0.263403 0 -0.217603" rotation="-0 90 0" shapeId="1" nodeId="154" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.017" translation="0.263403 0 -0.203564" rotation="-0 90 0" shapeId="1" nodeId="155" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.017" translation="0.263403 0 -0.224622" rotation="-0 90 0" shapeId="2" nodeId="156" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field32" nodeId="157">
+            <Shape visibility="false" name="barn1.018" translation="0.263403 0 -0.189525" rotation="-0 90 0" shapeId="1" nodeId="158" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.018" translation="0.263403 0 -0.175486" rotation="-0 90 0" shapeId="1" nodeId="159" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.018" translation="0.263403 0 -0.161447" rotation="-0 90 0" shapeId="1" nodeId="160" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.018" translation="0.263403 0 -0.147408" rotation="-0 90 0" shapeId="1" nodeId="161" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.018" translation="0.263403 0 -0.168467" rotation="-0 90 0" shapeId="2" nodeId="162" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field33" nodeId="163"/>
+          <TransformGroup name="field34" nodeId="164">
+            <Shape visibility="false" name="barn1.019" translation="0.263403 0 -0.0772139" rotation="-0 90 0" shapeId="1" nodeId="165" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.019" translation="0.263403 0 -0.063175" rotation="-0 90 0" shapeId="1" nodeId="166" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.019" translation="0.263403 0 -0.0491361" rotation="-0 90 0" shapeId="1" nodeId="167" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.019" translation="0.263403 0 -0.0350972" rotation="-0 90 0" shapeId="1" nodeId="168" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.019" translation="0.263403 0 -0.0561556" rotation="-0 90 0" shapeId="2" nodeId="169" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field35" nodeId="170"/>
+          <TransformGroup name="field36" nodeId="171"/>
+          <TransformGroup name="field37" nodeId="172">
+            <Shape visibility="false" name="barn1.020" translation="0.263403 0 0.0912528" rotation="-0 90 0" shapeId="1" nodeId="173" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.020" translation="0.263403 0 0.105292" rotation="-0 90 0" shapeId="1" nodeId="174" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.020" translation="0.263403 0 0.119331" rotation="-0 90 0" shapeId="1" nodeId="175" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.020" translation="0.263403 0 0.133369" rotation="-0 90 0" shapeId="1" nodeId="176" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.020" translation="0.263403 0 0.112311" rotation="-0 90 0" shapeId="2" nodeId="177" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+          <TransformGroup name="field38" nodeId="178"/>
+          <TransformGroup name="field39" nodeId="179">
+            <Shape visibility="false" name="barn1.021" translation="0.263403 0 0.203564" rotation="-0 90 0" shapeId="1" nodeId="180" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn2.021" translation="0.263403 0 0.217603" rotation="-0 90 0" shapeId="1" nodeId="181" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn3.021" translation="0.263403 0 0.231642" rotation="-0 90 0" shapeId="1" nodeId="182" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="barn4.021" translation="0.263403 0 0.245681" rotation="-0 90 0" shapeId="1" nodeId="183" castsShadows="true" receiveShadows="true" materialIds="1"/>
+            <Shape visibility="false" name="estate.021" translation="0.263403 0 0.224622" rotation="-0 90 0" shapeId="2" nodeId="184" castsShadows="true" receiveShadows="true" materialIds="2"/>
+          </TransformGroup>
+        </TransformGroup>
+        <Shape visibility="false" name="tokenKuh" shapeId="3" nodeId="185" castsShadows="true" receiveShadows="true" materialIds="3"/>
+        <Shape visibility="false" name="tokenMaehdrescher" shapeId="4" nodeId="186" castsShadows="true" receiveShadows="true" materialIds="4"/>
+        <Shape visibility="false" name="tokenMoai" shapeId="5" nodeId="187" castsShadows="true" receiveShadows="true" materialIds="5"/>
+        <Shape visibility="false" name="tokenPferd" shapeId="6" nodeId="188" castsShadows="true" receiveShadows="true" materialIds="6"/>
+        <Shape visibility="false" name="tokenSchwein" shapeId="7" nodeId="189" castsShadows="true" receiveShadows="true" materialIds="7"/>
+        <Shape visibility="false" name="tokenTraktor" shapeId="8" nodeId="190" castsShadows="true" receiveShadows="true" materialIds="8"/>
+      </TransformGroup>
+      <Shape name="collision" shapeId="9" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="191" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="9"/>
+      <TransformGroup name="interactionNode" translation="0 1 0" nodeId="192"/>
+      <TransformGroup name="visuals" nodeId="193">
+        <Shape name="boardFrame" shapeId="10" nodeId="194" castsShadows="true" receiveShadows="true" materialIds="10"/>
+        <Shape name="boardGold" shapeId="11" nodeId="195" castsShadows="true" receiveShadows="true" materialIds="11"/>
+        <Shape name="boardTop" translation="0 0.7926 0" shapeId="12" nodeId="196" castsShadows="true" receiveShadows="true" materialIds="12"/>
+        <Shape name="cardsEreignis" translation="0.12201 0.7925 0.12201" rotation="0 45 0" shapeId="13" nodeId="197" castsShadows="true" receiveShadows="true" materialIds="13"/>
+        <Shape name="cardsGemeinschaft" translation="-0.12201 0.7925 -0.12201" rotation="-0 -135 -0" shapeId="13" nodeId="198" castsShadows="true" receiveShadows="true" materialIds="14"/>
+        <Shape name="tableLegs" shapeId="14" nodeId="199" castsShadows="true" receiveShadows="true" materialIds="9"/>
+        <Shape name="tableTop" shapeId="15" nodeId="200" castsShadows="true" receiveShadows="true" materialIds="9"/>
+      </TransformGroup>
+      <TransformGroup name="areas" nodeId="201">
+        <TransformGroup name="clearArea" nodeId="202">
+          <TransformGroup name="clearAreaStart" translation="-0.65 0 -0.65" nodeId="203"/>
+          <TransformGroup name="clearAreaWidth" translation="0.65 0 -0.65" nodeId="204"/>
+          <TransformGroup name="clearAreaHeight" translation="-0.65 0 0.65" nodeId="205"/>
+        </TransformGroup>
+        <TransformGroup name="levelArea" nodeId="206">
+          <TransformGroup name="levelAreaStart" translation="-0.65 0 -0.65" nodeId="207"/>
+          <TransformGroup name="levelAreaWidth" translation="0.65 0 -0.65" nodeId="208"/>
+          <TransformGroup name="levelAreaHeight" translation="-0.65 0 0.65" nodeId="209"/>
+        </TransformGroup>
+        <TransformGroup name="aiUpdateArea" nodeId="210">
+          <TransformGroup name="aiUpdateAreaStart" translation="-0.65 0 -0.65" nodeId="211"/>
+          <TransformGroup name="aiUpdateAreaWidth" translation="0.65 0 -0.65" nodeId="212"/>
+          <TransformGroup name="aiUpdateAreaHeight" translation="-0.65 0 0.65" nodeId="213"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="languageVariants" visibility="false" nodeId="217">
+        <Shape name="boardTop_en" shapeId="12" nodeId="214" visibility="false" castsShadows="false" receiveShadows="false" materialIds="15"/>
+        <Shape name="cardsEreignis_en" shapeId="13" nodeId="215" visibility="false" castsShadows="false" receiveShadows="false" materialIds="16"/>
+        <Shape name="cardsGemeinschaft_en" shapeId="13" nodeId="216" visibility="false" castsShadows="false" receiveShadows="false" materialIds="17"/>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

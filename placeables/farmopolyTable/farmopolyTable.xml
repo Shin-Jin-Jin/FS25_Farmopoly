@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeable type="farmopolyTable">
+    <storeData>
+        <name>$l10n_farmopoly_storeName</name>
+        <functions>
+            <function>$l10n_farmopoly_storeFunction</function>
+        </functions>
+        <image>placeables/farmopolyTable/store_farmopolyTable.dds</image>
+        <price>2500</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>decoration</category>
+        <brush>
+            <type>placeable</type>
+            <category>decoration</category>
+            <tab>decoration</tab>
+        </brush>
+    </storeData>
+
+    <base>
+        <filename>placeables/farmopolyTable/farmopolyTable.i3d</filename>
+        <canBeRenamed>false</canBeRenamed>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true"/>
+
+    <!-- 1,3 x 1,3 m um den Tisch: Gras/Steine wegräumen, nicht planieren (Tisch steht frei), KI-Wege aktualisieren -->
+    <clearAreas>
+        <clearArea startNode="clearAreaStart" widthNode="clearAreaWidth" heightNode="clearAreaHeight"/>
+    </clearAreas>
+    <leveling requireLeveling="false" maxSmoothDistance="1" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="levelAreaStart" widthNode="levelAreaWidth" heightNode="levelAreaHeight"/>
+        </levelAreas>
+    </leveling>
+    <indoorAreas/>
+    <ai>
+        <updateAreas>
+            <updateArea startNode="aiUpdateAreaStart" widthNode="aiUpdateAreaWidth" heightNode="aiUpdateAreaHeight"/>
+        </updateAreas>
+    </ai>
+
+    <!--
+        Modell: in Blender gebaut und mit dem GIANTS-Exporter exportiert (Arbeitsdatei farmopoly_tisch.blend),
+        danach mit tools/postprocess_i3d.py nachbearbeitet. Die Pfade unten stammen aus diesem Export.
+        interactionNode : hier erscheint „Farmopoly spielen“ (Radius in m)
+        boardImage      : Brettbild fürs HUD; cornerRatio = Ecke / Brettbreite (255 von 1836 px = 0.139)
+        boardNode       : Mittelpunkt der bedruckten Brettoberseite (0,70 m), X nach rechts, Z = Bild unten
+        buildingsNode   : 40 Kinder field00..field39, je Straße barn1..4 + estate (Gutshof zuletzt)
+        token           : 3D-Spielfiguren als Kinder von board, das Skript setzt sie auf die Felder
+    -->
+    <farmopoly interactionNode="interactionNode" interactionRadius="2.5"
+               boardImage="textures/farmopoly_board.dds" boardLanguage="de" cornerRatio="0.139"
+               boardNode="board" boardSize="0.7" tokenHeight="0.0002" flipZ="false"
+               buildingsNode="buildings">
+        <token name="Moai" node="tokenMoai" icon="textures/tokens/token_Moai.dds" yawOffset="0"/>
+        <token name="Pferd" node="tokenPferd" icon="textures/tokens/token_Pferd.dds" yawOffset="-90"/>
+        <token name="Traktor" node="tokenTraktor" icon="textures/tokens/token_Traktor.dds" yawOffset="-90"/>
+        <token name="Kuh" node="tokenKuh" icon="textures/tokens/token_Kuh.dds" yawOffset="-90"/>
+        <token name="Maehdrescher" node="tokenMaehdrescher" icon="textures/tokens/token_Maehdrescher.dds" yawOffset="-90"/>
+        <token name="Schwein" node="tokenSchwein" icon="textures/tokens/token_Schwein.dds" yawOffset="-90"/>
+        <!-- Brett/Karten nach Spielsprache: boardLanguage = Sprache des Standard-Bretts,
+             jede andere Sprache nimmt ihre Variante, ohne eigene Variante die englische -->
+        <languageVariant language="en" boardImage="textures/farmopoly_board_en.dds">
+            <material node="boardTop" refNode="boardTopEn"/>
+            <material node="cardsEreignis" refNode="cardsEreignisEn"/>
+            <material node="cardsGemeinschaft" refNode="cardsGemeinschaftEn"/>
+        </languageVariant>
+    </farmopoly>
+
+    <i3dMappings>
+        <i3dMapping id="board" node="0>0"/>
+        <i3dMapping id="buildings" node="0>0|0"/>
+        <i3dMapping id="tokenKuh" node="0>0|1"/>
+        <i3dMapping id="tokenMaehdrescher" node="0>0|2"/>
+        <i3dMapping id="tokenMoai" node="0>0|3"/>
+        <i3dMapping id="tokenPferd" node="0>0|4"/>
+        <i3dMapping id="tokenSchwein" node="0>0|5"/>
+        <i3dMapping id="tokenTraktor" node="0>0|6"/>
+        <i3dMapping id="collision" node="0>1"/>
+        <i3dMapping id="interactionNode" node="0>2"/>
+        <i3dMapping id="visuals" node="0>3"/>
+        <i3dMapping id="boardTop" node="0>3|2"/>
+        <i3dMapping id="cardsEreignis" node="0>3|3"/>
+        <i3dMapping id="cardsGemeinschaft" node="0>3|4"/>
+        <i3dMapping id="boardTopEn" node="0>5|0"/>
+        <i3dMapping id="cardsEreignisEn" node="0>5|1"/>
+        <i3dMapping id="cardsGemeinschaftEn" node="0>5|2"/>
+        <i3dMapping id="clearAreaStart" node="0>4|0|0"/>
+        <i3dMapping id="clearAreaWidth" node="0>4|0|1"/>
+        <i3dMapping id="clearAreaHeight" node="0>4|0|2"/>
+        <i3dMapping id="levelAreaStart" node="0>4|1|0"/>
+        <i3dMapping id="levelAreaWidth" node="0>4|1|1"/>
+        <i3dMapping id="levelAreaHeight" node="0>4|1|2"/>
+        <i3dMapping id="aiUpdateAreaStart" node="0>4|2|0"/>
+        <i3dMapping id="aiUpdateAreaWidth" node="0>4|2|1"/>
+        <i3dMapping id="aiUpdateAreaHeight" node="0>4|2|2"/>
+    </i3dMappings>
+</placeable>

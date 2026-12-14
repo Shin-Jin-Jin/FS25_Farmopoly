@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="117">
+    <author>Shin_Jin_Jin</author>
+    <version>1.0.1.0</version>
+    <title>
+        <en>Farmopoly – Community Edition</en>
+    </title>
+    <description>
+        <en><![CDATA[A board game table for your farm: Farmopoly, the trading game all about the FS community, for 2–6 players.
+
+Features:
+- Game table in the shop under Decoration, with a 3D board, player tokens, barns and estates
+- Singleplayer against helpers (bots) or multiplayer with friends, also mixed
+- Buy fields, build barns and estates, take mortgages, draw Event and Community cards
+- Board and texts in English and German
+- The game is saved with your savegame
+
+How to play: walk up to the table and choose "Play Farmopoly". You can only play while standing at the table.
+
+Play money only: Farmopoly money is completely separate from your farm money. There are no stakes, and nothing can be paid in or out.
+
+Category: Decoration
+Price: $2,500
+Daily upkeep: $0
+
+Changelog 1.0.1.0:
+- Player tokens on the table now face the direction of travel]]></en>
+        <de><![CDATA[Ein Brettspiel-Tisch für deinen Hof: Farmopoly, das Handelsspiel rund um die LS-Community, für 2–6 Spieler.
+
+Funktionen:
+- Spieltisch im Shop unter Deko, mit 3D-Brett, Spielfiguren, Scheunen und Gutshöfen
+- Einzelspieler gegen Helfer (Bots) oder Multiplayer mit Freunden, auch gemischt
+- Felder kaufen, Scheunen und Gutshöfe bauen, Hypotheken aufnehmen, Ereignis- und Gemeinschaftskarten ziehen
+- Brett und Texte auf Deutsch und Englisch
+- Der Spielstand wird mit dem Savegame gespeichert
+
+So geht's: Zum Tisch gehen und „Farmopoly spielen“ wählen. Gespielt wird nur direkt am Tisch.
+
+Nur Spielgeld: Das Farmopoly-Geld ist komplett vom Farmgeld getrennt. Es gibt keinen Einsatz, und nichts kann ein- oder ausgezahlt werden.
+
+Shopkategorie: Dekorationen
+Preis: 2.500 €
+Täglicher Unterhalt: 0 €
+
+Changelog 1.0.1.0:
+- Spielfiguren auf dem Tisch schauen jetzt in Laufrichtung]]></de>
+    </description>
+    <iconFilename>icon_farmopoly.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/FarmopolyText.lua"/>
+        <sourceFile filename="scripts/FarmopolyBoard.lua"/>
+        <sourceFile filename="scripts/FarmopolyGame.lua"/>
+        <sourceFile filename="scripts/FarmopolyBot.lua"/>
+        <sourceFile filename="scripts/FarmopolyLayout.lua"/>
+        <sourceFile filename="scripts/FarmopolyUtil.lua"/>
+        <sourceFile filename="scripts/FarmopolyHud.lua"/>
+        <sourceFile filename="scripts/FarmopolyActivatable.lua"/>
+        <sourceFile filename="scripts/events/FarmopolyActionEvent.lua"/>
+        <sourceFile filename="scripts/events/FarmopolyStateEvent.lua"/>
+        <sourceFile filename="scripts/FarmopolyMain.lua"/>
+    </extraSourceFiles>
+
+    <placeableSpecializations>
+        <specialization name="farmopolyTable" className="PlaceableFarmopolyTable" filename="scripts/PlaceableFarmopolyTable.lua"/>
+    </placeableSpecializations>
+
+    <placeableTypes>
+        <type name="farmopolyTable" parent="simplePlaceable" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="farmopolyTable"/>
+        </type>
+    </placeableTypes>
+
+    <storeItems>
+        <storeItem xmlFilename="placeables/farmopolyTable/farmopolyTable.xml"/>
+    </storeItems>
+
+    <actions>
+        <action name="FARMOPOLY_ROLL" category="ONFOOT"/>
+        <action name="FARMOPOLY_BUY" category="ONFOOT"/>
+        <action name="FARMOPOLY_DECLINE" category="ONFOOT"/>
+        <action name="FARMOPOLY_END_TURN" category="ONFOOT"/>
+        <action name="FARMOPOLY_PAY_JAIL" category="ONFOOT"/>
+        <action name="FARMOPOLY_SELECT_PREV" category="ONFOOT"/>
+        <action name="FARMOPOLY_SELECT_NEXT" category="ONFOOT"/>
+        <action name="FARMOPOLY_BUILD" category="ONFOOT"/>
+        <action name="FARMOPOLY_SELL" category="ONFOOT"/>
+        <action name="FARMOPOLY_MORTGAGE" category="ONFOOT"/>
+        <action name="FARMOPOLY_JOIN" category="ONFOOT"/>
+        <action name="FARMOPOLY_ADD_BOT" category="ONFOOT"/>
+        <action name="FARMOPOLY_START" category="ONFOOT"/>
+        <action name="FARMOPOLY_GIVE_UP" category="ONFOOT"/>
+        <action name="FARMOPOLY_RESET" category="ONFOOT"/>
+        <action name="FARMOPOLY_LEAVE" category="ONFOOT"/>
+    </actions>
+
+    <inputBinding>
+        <actionBinding action="FARMOPOLY_ROLL"><binding device="KB_MOUSE_DEFAULT" input="KEY_r"/></actionBinding>
+        <actionBinding action="FARMOPOLY_BUY"><binding device="KB_MOUSE_DEFAULT" input="KEY_b"/></actionBinding>
+        <actionBinding action="FARMOPOLY_DECLINE"><binding device="KB_MOUSE_DEFAULT" input="KEY_v"/></actionBinding>
+        <actionBinding action="FARMOPOLY_END_TURN"><binding device="KB_MOUSE_DEFAULT" input="KEY_n"/></actionBinding>
+        <actionBinding action="FARMOPOLY_PAY_JAIL"><binding device="KB_MOUSE_DEFAULT" input="KEY_p"/></actionBinding>
+        <actionBinding action="FARMOPOLY_SELECT_PREV"><binding device="KB_MOUSE_DEFAULT" input="KEY_left"/></actionBinding>
+        <actionBinding action="FARMOPOLY_SELECT_NEXT"><binding device="KB_MOUSE_DEFAULT" input="KEY_right"/></actionBinding>
+        <actionBinding action="FARMOPOLY_BUILD"><binding device="KB_MOUSE_DEFAULT" input="KEY_up"/></actionBinding>
+        <actionBinding action="FARMOPOLY_SELL"><binding device="KB_MOUSE_DEFAULT" input="KEY_down"/></actionBinding>
+        <actionBinding action="FARMOPOLY_MORTGAGE"><binding device="KB_MOUSE_DEFAULT" input="KEY_m"/></actionBinding>
+        <actionBinding action="FARMOPOLY_JOIN"><binding device="KB_MOUSE_DEFAULT" input="KEY_t"/></actionBinding>
+        <actionBinding action="FARMOPOLY_ADD_BOT"><binding device="KB_MOUSE_DEFAULT" input="KEY_k"/></actionBinding>
+        <actionBinding action="FARMOPOLY_START"><binding device="KB_MOUSE_DEFAULT" input="KEY_g"/></actionBinding>
+        <actionBinding action="FARMOPOLY_GIVE_UP"><binding device="KB_MOUSE_DEFAULT" input="KEY_u"/></actionBinding>
+        <actionBinding action="FARMOPOLY_RESET"><binding device="KB_MOUSE_DEFAULT" input="KEY_delete"/></actionBinding>
+        <actionBinding action="FARMOPOLY_LEAVE"><binding device="KB_MOUSE_DEFAULT" input="KEY_backspace"/></actionBinding>
+    </inputBinding>
+
+    <l10n filenamePrefix="l10n/l10n"/>
+</modDesc>
