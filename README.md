@@ -1,6 +1,6 @@
 # Farmopoly – Community Edition (FS25 / LS25)
 
-![Farmopoly-Spieltisch](.github/vorschau.jpg)
+![Farmopoly-Spieltisch im LS25](.github/screenshots/tisch.jpg)
 
 **Deutsch** · [English](#english)
 
@@ -17,6 +17,12 @@ Ein Brettspiel-Tisch für deinen Hof: Farmopoly, das Handelsspiel rund um die LS
 - Der Spielstand wird mit dem Savegame gespeichert
 
 **Nur Spielgeld:** Das Farmopoly-Geld ist komplett vom Farmgeld getrennt. Es gibt keinen Einsatz, nichts kann ein- oder ausgezahlt werden.
+
+## Screenshots
+
+| Spielen am Tisch | Spielansicht |
+|---|---|
+| ![Am Tisch](.github/screenshots/spielen.jpg) | ![Spielansicht mit Brett und Log](.github/screenshots/spiel.jpg) |
 
 ## Installation
 
